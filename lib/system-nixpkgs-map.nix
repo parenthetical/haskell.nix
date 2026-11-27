@@ -72,7 +72,7 @@ in
   asound = [ (pkgs.alsa-lib or alsaLib) ];
   ffi = null;
   bz2 = [ bzip2 ];
-  util = [ utillinux ];
+  util = [ (pkgs.util-linux or utillinux) ];
   magic = [ file ];
   pgcommon = postgresqlLibs;
   pgport = postgresqlLibs;
