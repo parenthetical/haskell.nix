@@ -34,7 +34,8 @@ in
   #
   #    error: 'libcxxabi' was merged into 'libcxx'
   #
-  "c++abi" = if (__tryEval libcxxabi).success then [ libcxxabi ] else [ libcxx ];
+  # and later the alias went away.
+  "c++abi" = if pkgs ? libcxxabi && (__tryEval pkgs.libcxxabi).success then [ pkgs.libcxxabi ] else [ libcxx ];
   system-cxx-std-lib = [];
   "stdc++" = gcclibs;
   "stdc++-6" = gcclibs;
@@ -66,9 +67,9 @@ in
   Xxf86vm = [ (pkgs.libxxf86vm or xorg.libXxf86vm) ];
   Xcursor = [ (pkgs.libxcursor or xorg.libXcursor) ];
   Xinerama = [ (pkgs.libxinerama or xorg.libXinerama) ];
-  mysqlclient = [ mysql ];
+  mysqlclient = [ (pkgs.libmysqlclient or mysql) ];
   Imlib2 = [ imlib2 ];
-  asound = [ alsaLib ];
+  asound = [ (pkgs.alsa-lib or alsaLib) ];
   ffi = null;
   bz2 = [ bzip2 ];
   util = [ utillinux ];
@@ -119,7 +120,7 @@ in
   # odbc package requires unixODBC packages to be installed in order to successfully
   # compile C sources (https://github.com/fpco/odbc/blob/master/cbits/odbc.c)
   odbc = [ (pkgs.unixodbc or unixODBC) ];
-  opencv = [ opencv3 ];
+  opencv = [ (pkgs.opencv3 or opencv) ];
   phonenumber = [ libphonenumber ];
   icuuc = [ icu ];
   icui18n = [ icu ];
