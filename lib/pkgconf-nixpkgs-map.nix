@@ -221,6 +221,7 @@ pkgs:
     "SDL2_mixer" = [ "SDL2_mixer" ];
     "SDL2_net" = [ "SDL2_net" ];
     "SDL2_ttf" = [ "SDL2_ttf" ];
+    "sdl3" = [ "sdl3" ];
 #    "SDL2_ttf" = [ "SDL2_ttf_2_0_15" ];
     "SDL_Pango" = [ "SDL_Pango" ];
     "SDL_audiolib" = [ "SDL_audiolib" ];
@@ -1696,6 +1697,7 @@ pkgs:
     "flann" = [ "flann" ];
     "flatbuffers" = [ "flatbuffers" ];
     "flatpak" = [ "flatpak" ];
+    "flint" = [ "flint" ];
     "fluidsynth" = [ "fluidsynth" ];
     "fmt" = [ "fmt" ];
 #    "fmt" = [ "fmt_7" ];
@@ -2330,6 +2332,10 @@ pkgs:
 #    "harfbuzz-subset" = [ "harfbuzzFull" ];
     "libhdate" = [ "hdate" ];
     "hdf-4.2.15" = [ "hdf4" ];
+    "hdf5" = [ "hdf5" ];
+    "hdf5_cpp" = [ "hdf5" ];
+    "hdf5_hl" = [ "hdf5" ];
+    "hdf5_hl_cpp" = [ "hdf5" ];
     "blosc_filter" = [ "hdf5-blosc" ];
     "cds" = [ "hdt" ];
     "hdt" = [ "hdt" ];
@@ -4911,6 +4917,7 @@ pkgs:
 #    "gmock" = [ "robo3t" ];
 #    "gtest_main" = [ "robo3t" ];
 #    "gtest" = [ "robo3t" ];
+    "rocksdb" = [ "rocksdb" ];
     "rofi" = [ "rofi" ];
 #    "rofi" = [ "rofi-unwrapped" ];
 #    "rofi" = [ "rofi-wayland" ];
