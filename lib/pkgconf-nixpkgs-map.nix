@@ -2623,6 +2623,7 @@ pkgs:
     "libleptongui" = [ "lepton-eda" ];
     "liblepton" = [ "lepton-eda" ];
     "lept" = [ "leptonica" ];
+    "Lerc" = [ "lerc" ];
     "leveldb" = [ "leveldb" ];
     "lhapdf" = [ "lhapdf" ];
     "liblhasa" = [ "lhasa" ];
@@ -2678,6 +2679,7 @@ pkgs:
     "libbitcoin-network" = [ "libbitcoin-network" ];
     "libbitcoin-protocol" = [ "libbitcoin-protocol" ];
     "libbladeRF" = [ "libbladeRF" ];
+    "libblake3" = [ "libblake3" ];
     "blockdev" = [ "libblockdev" ];
     "blockdev-utils" = [ "libblockdev" ];
 #    "bluedevil" = [ "libbluedevil" ];
@@ -2771,6 +2773,7 @@ pkgs:
     "libdc1394-2" = [ "libdc1394" ];
     "libde265" = [ "libde265" ];
     "libdecor-0" = [ "libdecor" ];
+    "libdeflate" = [ "libdeflate" ];
     "deltachat" = [ "libdeltachat" ];
     "IL" = [ "libdevil" ];
     "ILU" = [ "libdevil" ];
@@ -2781,10 +2784,12 @@ pkgs:
 #    "libdigidoc" = [ "libdigidoc" ];
     "libdigidocpp" = [ "libdigidocpp" ];
     "libdiscid" = [ "libdiscid" ];
+    "libdisplay-info" = [ "libdisplay-info" ];
     "libdivecomputer" = [ "libdivecomputer" ];
     "libdmapsharing-4.0" = [ "libdmapsharing" ];
     "libdmtx" = [ "libdmtx" ];
     "libdnf" = [ "libdnf" ];
+    "dovi" = [ "libdovi" ];
     "libdrm_amdgpu" = [ "libdrm" ];
     "libdrm_intel" = [ "libdrm" ];
     "libdrm" = [ "libdrm" ];
@@ -3417,6 +3422,7 @@ pkgs:
     "libwacom" = [ "libwacom" ];
     "libwbxml2" = [ "libwbxml" ];
     "libwebcam" = [ "libwebcam" ];
+    "libsharpyuv" = [ "libwebp" ];
     "libwebpdecoder" = [ "libwebp" ];
     "libwebpdemux" = [ "libwebp" ];
     "libwebp" = [ "libwebp" ];
