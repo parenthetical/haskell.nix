@@ -5679,7 +5679,7 @@ pkgs:
     "zzipfseeko" = [ "zziplib" ];
     "zziplib" = [ "zziplib" ];
     "zzipmmapped" = [ "zziplib" ];
-} // pkgs.haskell-nix.extraPkgconfigMappings) //
+} // pkgs.haskell-nix.extraPkgconfigMappings or {}) //
   lookupAttrsIn xorgCompat {
     # Adding xlibsWrapper since it was used here beofre.
     # Putting libX11 first though so it can be used to get the version
