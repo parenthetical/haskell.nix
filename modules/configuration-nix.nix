@@ -137,6 +137,12 @@ in addPackageKeys {
     (pkgs.buildPackages.haskell-nix.tool config.compiler.nix-name "happy" {})
   ];
 
+  # gnutls has a .chs module, which Cabal runs c2hs on, and its cabal file
+  # doesn't name c2hs.
+  packages.gnutls.components.library.build-tools = [
+    (pkgs.buildPackages.haskell-nix.tool config.compiler.nix-name "c2hs" {})
+  ];
+
   packages.bindings-GLFW.components.library.libs = [
     (pkgs.libxext or pkgs.xorg.libXext)
   ];
